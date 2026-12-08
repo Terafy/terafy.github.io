@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Orbium | Terafy</title>
-    <meta name="description" content="Orbium is an autobattler by Terafy with a campaign and Endless Mode.">
+    <meta name="description" content="Orbium is a PC autobattler developed and published by Terafy. Play the campaign, take on Endless Mode, or create your own arenas.">
     <link rel="canonical" href="https://orbium.pp.ua/">
     <style>
         body {
@@ -15,20 +15,52 @@
             background: #fff;
             font: 1rem / 1.65 system-ui, sans-serif;
         }
-        h1 {
-            margin: 0 0 .5rem;
-            color: #111;
-            line-height: 1.25;
+        header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: .5rem 1.5rem;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #ddd;
         }
+        header strong { color: #111; }
+        nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+        h1, h2 { color: #111; line-height: 1.25; }
+        h1 { margin: 0 0 .5rem; font-size: 2.5rem; }
+        h2 { margin: 1.75rem 0 .5rem; font-size: 1.35rem; }
         p { margin: .5rem 0 1rem; }
-        a { color: #174e9b; }
+        dt { margin-top: .8rem; font-weight: bold; }
+        dd { margin: .15rem 0 0; }
+        a { color: #174e9b; overflow-wrap: anywhere; }
     </style>
 </head>
 <body>
+    <header>
+        <strong>Terafy</strong>
+        <nav aria-label="Site">
+            <a href="#publisher">Publisher and contact</a>
+            <a href="orbium-epic.html">Orbium Privacy Policy</a>
+        </nav>
+    </header>
     <main>
         <h1>Orbium</h1>
-        <p>Orbium is an autobattler by Terafy. Build and upgrade your army, take on campaign bosses, or see how many waves you can survive in Endless Mode.</p>
-        <p><a href="orbium-epic.html">Privacy Policy for Epic Games Store</a></p>
+        <p>Orbium is a strategy autobattler for PC. Recruit units, build a team, and upgrade your army between rounds. Your units fight automatically once combat starts.</p>
+
+        <h2>Game modes</h2>
+        <dl>
+            <dt>Campaign</dt>
+            <dd>Advance through sectors, adapt your army to new enemies, and take on bosses.</dd>
+            <dt>Endless Mode</dt>
+            <dd>Survive successive waves and try to beat your best result. Launch the Epic Games Store edition from Epic Games Launcher to use online achievements and the leaderboard.</dd>
+            <dt>Sandbox and map editor</dt>
+            <dd>Build custom arenas and run simulations to see how different teams fight.</dd>
+        </dl>
+
+        <h2 id="publisher">Publisher and contact</h2>
+        <p>Terafy is the independent developer and publisher of Orbium, based in Ukraine.</p>
+        <p>For game support or privacy questions, contact <a href="mailto:Terafydev@gmail.com">Terafydev@gmail.com</a>.</p>
+        <p><a href="orbium-epic.html">Privacy Policy for the Epic Games Store edition of Orbium</a></p>
     </main>
 </body>
 </html>
